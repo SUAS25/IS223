@@ -1,0 +1,53 @@
+hheader {
+    /* เพิ่ม Overlay จางๆ เพื่อให้ตัวหนังสือสีขาวอ่านง่ายขึ้นบนรูปภาพ */
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+                url(../img/korpalace.jpg) no-repeat center center;
+    background-size: cover;    
+    padding-top: 8rem;  
+    padding-bottom: 8rem; /* เปลี่ยนจาก border เป็น padding */
+    min-height: 500px;    /* ใช้ min-height แทน height */
+    display: flex;
+    align-items: center;  /* จัดเนื้อหาให้อยู่กึ่งกลางแนวตั้ง */
+}
+
+.features-icons {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.features-icons-icon {    
+    font-size: 3rem;
+    margin-top: 1rem;
+    color: rgb(255, 18, 101);
+    /* เพิ่ม Transition เผื่อทำ Hover Effect */
+    transition: transform 0.3s ease; 
+}
+
+/* เพิ่มลูกเล่นเวลาเอาเมาส์วางที่ไอคอน */
+.features-icons-item:hover .features-icons-icon {
+    transform: scale(1.1);
+}
+
+.showcase-img {
+    background-size: cover;
+    background-position: center;
+    min-height: 30rem;
+}
+
+.showcase-text {
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ปรับปรุงให้รองรับมือถือ (Responsive) */
+@media (max-width: 768px) {
+    header {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    .showcase-text {
+        padding: 2rem;
+    }
+}
